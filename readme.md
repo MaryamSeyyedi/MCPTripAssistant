@@ -15,7 +15,7 @@ Implementation of an AI Travel Planner  which accepts the user's requests in nat
 | ------------- | ------------- |
 | Hotel suggestions  | Tavily API  |
 | Flight Research  | AviationStack API  |
-| Backend  | FastAPI  |
+| Backend  | FastAPI, Python  |
 | Multi-agent Orchestration  | LangGraph and MCP  |
 | Database  | PostgreSQL  |
 | LLM  | Groq  |
@@ -23,7 +23,6 @@ Implementation of an AI Travel Planner  which accepts the user's requests in nat
 | UI  | Jinja2 + HTML/CSS/JavaScript  |
 
 
-## Setup
 
 ### Prerequisites
 - API Keys:
@@ -36,7 +35,7 @@ Implementation of an AI Travel Planner  which accepts the user's requests in nat
 
 ### Installation
 
-Create Conda environment, install requirements, formet code:
+Create Conda environment, install requirements:
 ```
 python -m venv .venv
 source .venv\Scripts\activate
@@ -55,7 +54,8 @@ python app.py
 ## API Endpoints
 
 | Service | URL |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- |
+| Web application | [http://127.0.0.1/8000/](http://127.0.0.1/8000/)
 | Health Check | [http://127.0.0.1/8000/health](http://127.0.0.1/8000/health)
 | Travel Planner | [http://127.0.0.1/8000/api/travel](http://127.0.0.1/8000/api/travel)
 
